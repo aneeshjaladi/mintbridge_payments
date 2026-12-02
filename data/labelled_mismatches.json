@@ -1,0 +1,512 @@
+[
+  {
+    "id": "case-01",
+    "true_cause": "NOT_RECORDED_IN_LEDGER",
+    "mismatch": {
+      "type": "MISSING_IN_LEDGER",
+      "payment_id": "b8db0672-f42d-47cc-80d4-af5974273ca3",
+      "bank_reference": "BNK-F8CDA88B436D",
+      "ledger_amount_minor": null,
+      "bank_amount_minor": 175840,
+      "currency": "USD",
+      "details": {
+        "bank_memo": "",
+        "bank_settled_at": "2026-11-30T10:12:00+00:00"
+      }
+    }
+  },
+  {
+    "id": "case-02",
+    "true_cause": "BANK_FEE_DEDUCTED",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "23b8c1e9-3924-46de-beb1-3b9046685257",
+      "bank_reference": "BNK-BD9C66B3AD3C",
+      "ledger_amount_minor": 720487,
+      "bank_amount_minor": 715281,
+      "currency": "GBP",
+      "details": {
+        "difference_minor": -5206,
+        "cross_currency": false,
+        "bank_memo": "WIRE CHARGE"
+      }
+    }
+  },
+  {
+    "id": "case-03",
+    "true_cause": "BANK_DUPLICATE_ROW",
+    "mismatch": {
+      "type": "DUPLICATE_IN_BANK",
+      "payment_id": "757750a9-a491-40b2-aa1f-ca65e27a984d",
+      "bank_reference": "BNK-3F22FAF823BE",
+      "ledger_amount_minor": 543481,
+      "bank_amount_minor": 543481,
+      "currency": "EUR",
+      "details": {
+        "row_count": 2,
+        "rows_identical": true,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-04",
+    "true_cause": "AMOUNT_TYPO",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "5fb8d16c-2720-497d-b2eb-d6899be578c7",
+      "bank_reference": "BNK-F4188F3F8A14",
+      "ledger_amount_minor": 892554,
+      "bank_amount_minor": 892545,
+      "currency": "USD",
+      "details": {
+        "difference_minor": -9,
+        "cross_currency": false,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-05",
+    "true_cause": "FX_RATE_DIFFERENCE",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85",
+      "bank_reference": "BNK-4B0DBB418D52",
+      "ledger_amount_minor": 377370,
+      "bank_amount_minor": 373862,
+      "currency": "USD",
+      "details": {
+        "difference_minor": -3508,
+        "cross_currency": true,
+        "ledger_fx_rate": "0.9213",
+        "bank_memo": "FX ADJ"
+      }
+    }
+  },
+  {
+    "id": "case-06",
+    "true_cause": "AMOUNT_TYPO",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "e0c53cb8-3da9-42a9-8ed4-2f1a3d4cbf37",
+      "bank_reference": "BNK-15ED62691429",
+      "ledger_amount_minor": 390612,
+      "bank_amount_minor": 396012,
+      "currency": "USD",
+      "details": {
+        "difference_minor": 5400,
+        "cross_currency": false,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-07",
+    "true_cause": "UNKNOWN",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "3ae8cc93-8dcd-4d03-969b-666205628059",
+      "bank_reference": "BNK-122C9A5601D7",
+      "ledger_amount_minor": 88000,
+      "bank_amount_minor": 91337,
+      "currency": "GBP",
+      "details": {
+        "difference_minor": 3337,
+        "cross_currency": false,
+        "bank_memo": "ADJ"
+      }
+    }
+  },
+  {
+    "id": "case-08",
+    "true_cause": "TIMING_CUTOFF",
+    "mismatch": {
+      "type": "MISSING_IN_BANK",
+      "payment_id": "ce177b4e-0837-48a3-9261-a7ab3aa2e4f9",
+      "bank_reference": "BNK-10F1BC81448A",
+      "ledger_amount_minor": 78655,
+      "bank_amount_minor": null,
+      "currency": "USD",
+      "details": {
+        "payment_status": "SETTLED",
+        "bank_cutoff_utc": "17:00",
+        "minutes_before_cutoff": 25
+      }
+    }
+  },
+  {
+    "id": "case-09",
+    "true_cause": "TIMING_CUTOFF",
+    "mismatch": {
+      "type": "MISSING_IN_BANK",
+      "payment_id": "7656af72-29d4-4eef-beab-edcbbaa80dd4",
+      "bank_reference": "BNK-ECE66FA2FD51",
+      "ledger_amount_minor": 580086,
+      "bank_amount_minor": null,
+      "currency": "USD",
+      "details": {
+        "payment_status": "SETTLED",
+        "bank_cutoff_utc": "17:00",
+        "minutes_before_cutoff": 6
+      }
+    }
+  },
+  {
+    "id": "case-10",
+    "true_cause": "PARTIAL_SETTLEMENT",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "c2b6d2c5-fa5d-4100-91b7-e948d0e6e660",
+      "bank_reference": "BNK-20DE435D2031",
+      "ledger_amount_minor": 549596,
+      "bank_amount_minor": 274798,
+      "currency": "EUR",
+      "details": {
+        "difference_minor": -274798,
+        "cross_currency": false,
+        "bank_memo": "PARTIAL"
+      }
+    }
+  },
+  {
+    "id": "case-11",
+    "true_cause": "BANK_DUPLICATE_ROW",
+    "mismatch": {
+      "type": "DUPLICATE_IN_BANK",
+      "payment_id": "e5d7b875-6dad-46c7-95a7-6d79bf3c4c06",
+      "bank_reference": "BNK-382567B85CAB",
+      "ledger_amount_minor": 608637,
+      "bank_amount_minor": 608637,
+      "currency": "EUR",
+      "details": {
+        "row_count": 2,
+        "rows_identical": true,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-12",
+    "true_cause": "NOT_RECORDED_IN_LEDGER",
+    "mismatch": {
+      "type": "MISSING_IN_LEDGER",
+      "payment_id": "ae270da7-02f0-4b90-b143-262fdc5c0eed",
+      "bank_reference": "BNK-E2817EFDAE84",
+      "ledger_amount_minor": null,
+      "bank_amount_minor": 590099,
+      "currency": "USD",
+      "details": {
+        "bank_memo": "",
+        "bank_settled_at": "2026-11-30T10:12:00+00:00"
+      }
+    }
+  },
+  {
+    "id": "case-13",
+    "true_cause": "UNKNOWN",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "1efa2197-7394-488f-847f-d9b4e64d1bcb",
+      "bank_reference": "BNK-568CC69B1064",
+      "ledger_amount_minor": 123456,
+      "bank_amount_minor": 187001,
+      "currency": "USD",
+      "details": {
+        "difference_minor": 63545,
+        "cross_currency": false,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-14",
+    "true_cause": "TIMING_CUTOFF",
+    "mismatch": {
+      "type": "MISSING_IN_BANK",
+      "payment_id": "e059a0ee-9132-463e-b162-87e4e9c349e0",
+      "bank_reference": "BNK-A7CAD415366E",
+      "ledger_amount_minor": 241231,
+      "bank_amount_minor": null,
+      "currency": "USD",
+      "details": {
+        "payment_status": "SETTLED",
+        "bank_cutoff_utc": "17:00",
+        "minutes_before_cutoff": 38
+      }
+    }
+  },
+  {
+    "id": "case-15",
+    "true_cause": "BANK_FEE_DEDUCTED",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "b2b9437a-28df-4ec4-8e4a-2bbdc241330b",
+      "bank_reference": "BNK-27CD81304722",
+      "ledger_amount_minor": 341704,
+      "bank_amount_minor": 339204,
+      "currency": "USD",
+      "details": {
+        "difference_minor": -2500,
+        "cross_currency": false,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-16",
+    "true_cause": "NOT_RECORDED_IN_LEDGER",
+    "mismatch": {
+      "type": "MISSING_IN_LEDGER",
+      "payment_id": "a4161293-c4c2-42e3-844e-a7c8c0398710",
+      "bank_reference": "BNK-6F4CC69A4B22",
+      "ledger_amount_minor": null,
+      "bank_amount_minor": 573054,
+      "currency": "USD",
+      "details": {
+        "bank_memo": "REMIT",
+        "bank_settled_at": "2026-11-30T10:12:00+00:00"
+      }
+    }
+  },
+  {
+    "id": "case-17",
+    "true_cause": "BANK_FEE_DEDUCTED",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "18c26797-6142-4a7d-97be-31111a2a73ed",
+      "bank_reference": "BNK-9A8DCA03580D",
+      "ledger_amount_minor": 275772,
+      "bank_amount_minor": 269114,
+      "currency": "EUR",
+      "details": {
+        "difference_minor": -6658,
+        "cross_currency": false,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-18",
+    "true_cause": "FX_RATE_DIFFERENCE",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "a9488d99-0bbb-4599-91ce-5dd2b45ed1f0",
+      "bank_reference": "BNK-FC377A4C4A15",
+      "ledger_amount_minor": 759176,
+      "bank_amount_minor": 765077,
+      "currency": "USD",
+      "details": {
+        "difference_minor": 5901,
+        "cross_currency": true,
+        "ledger_fx_rate": "0.9213",
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-19",
+    "true_cause": "BANK_DUPLICATE_ROW",
+    "mismatch": {
+      "type": "DUPLICATE_IN_BANK",
+      "payment_id": "dc713d96-0c0f-4195-817a-f08a1745d6d8",
+      "bank_reference": "BNK-28F49481A0A0",
+      "ledger_amount_minor": 165051,
+      "bank_amount_minor": 165051,
+      "currency": "EUR",
+      "details": {
+        "row_count": 2,
+        "rows_identical": true,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-20",
+    "true_cause": "FX_RATE_DIFFERENCE",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "a5e5a5ab-aefc-4ad8-afc8-9849b3aa7efe",
+      "bank_reference": "BNK-2BCFBE01A28D",
+      "ledger_amount_minor": 472528,
+      "bank_amount_minor": 468417,
+      "currency": "USD",
+      "details": {
+        "difference_minor": -4111,
+        "cross_currency": true,
+        "ledger_fx_rate": "0.9213",
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-21",
+    "true_cause": "PARTIAL_SETTLEMENT",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "8a0f4efb-edcd-465e-b638-6821f6e07cc0",
+      "bank_reference": "BNK-337EA2DFB09B",
+      "ledger_amount_minor": 483692,
+      "bank_amount_minor": 362769,
+      "currency": "EUR",
+      "details": {
+        "difference_minor": -120923,
+        "cross_currency": false,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-22",
+    "true_cause": "BANK_DUPLICATE_ROW",
+    "mismatch": {
+      "type": "DUPLICATE_IN_BANK",
+      "payment_id": "ff01cf99-988c-44c9-a1b1-cd2262801c45",
+      "bank_reference": "BNK-F89897B9405C",
+      "ledger_amount_minor": 462666,
+      "bank_amount_minor": 462666,
+      "currency": "USD",
+      "details": {
+        "row_count": 2,
+        "rows_identical": true,
+        "bank_memo": ""
+      }
+    }
+  },
+  {
+    "id": "case-23",
+    "true_cause": "PARTIAL_SETTLEMENT",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "2a45c2ab-8cbf-4db0-b264-accc79ac1b1e",
+      "bank_reference": "BNK-9B49BD26DF57",
+      "ledger_amount_minor": 731796,
+      "bank_amount_minor": 182949,
+      "currency": "EUR",
+      "details": {
+        "difference_minor": -548847,
+        "cross_currency": false,
+        "bank_memo": "PART PMT"
+      }
+    }
+  },
+  {
+    "id": "case-24",
+    "true_cause": "TIMING_CUTOFF",
+    "mismatch": {
+      "type": "MISSING_IN_BANK",
+      "payment_id": "af42e12f-3838-4326-8e94-4239b02b61c4",
+      "bank_reference": "BNK-C6A7EE39C4B0",
+      "ledger_amount_minor": 691088,
+      "bank_amount_minor": null,
+      "currency": "USD",
+      "details": {
+        "payment_status": "SETTLED",
+        "bank_cutoff_utc": "17:00",
+        "minutes_before_cutoff": 14
+      }
+    }
+  },
+  {
+    "id": "case-25",
+    "true_cause": "UNKNOWN",
+    "mismatch": {
+      "type": "MISSING_IN_BANK",
+      "payment_id": "fec21bbe-6624-4bfa-8fcc-a39ab683d2e6",
+      "bank_reference": "BNK-702753A15F98",
+      "ledger_amount_minor": 310000,
+      "bank_amount_minor": null,
+      "currency": "USD",
+      "details": {
+        "payment_status": "SETTLED",
+        "bank_cutoff_utc": "17:00",
+        "minutes_before_cutoff": 720
+      }
+    }
+  },
+  {
+    "id": "case-26",
+    "true_cause": "BANK_FEE_DEDUCTED",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "8b8148f6-b38a-488c-a65e-d389b74d0fb1",
+      "bank_reference": "BNK-96DA1DAC72FF",
+      "ledger_amount_minor": 681262,
+      "bank_amount_minor": 677495,
+      "currency": "USD",
+      "details": {
+        "difference_minor": -3767,
+        "cross_currency": false,
+        "bank_memo": "FEE ADJ"
+      }
+    }
+  },
+  {
+    "id": "case-27",
+    "true_cause": "FX_RATE_DIFFERENCE",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "a2bc372f-7412-4293-8729-4739614ff3d7",
+      "bank_reference": "BNK-5EC42E0829A3",
+      "ledger_amount_minor": 183667,
+      "bank_amount_minor": 181709,
+      "currency": "USD",
+      "details": {
+        "difference_minor": -1958,
+        "cross_currency": true,
+        "ledger_fx_rate": "0.9213",
+        "bank_memo": "RATE DIFF"
+      }
+    }
+  },
+  {
+    "id": "case-28",
+    "true_cause": "BANK_FEE_DEDUCTED",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "07a0ca6e-0822-48f3-ac03-1199972a8469",
+      "bank_reference": "BNK-815EF6D13B8F",
+      "ledger_amount_minor": 621858,
+      "bank_amount_minor": 619358,
+      "currency": "USD",
+      "details": {
+        "difference_minor": -2500,
+        "cross_currency": false,
+        "bank_memo": "FEE"
+      }
+    }
+  },
+  {
+    "id": "case-29",
+    "true_cause": "NOT_RECORDED_IN_LEDGER",
+    "mismatch": {
+      "type": "MISSING_IN_LEDGER",
+      "payment_id": "e9a1fa6f-81f7-4d1c-adbc-2134c30ff46e",
+      "bank_reference": "BNK-4C66E0A8A013",
+      "ledger_amount_minor": null,
+      "bank_amount_minor": 534902,
+      "currency": "USD",
+      "details": {
+        "bank_memo": "INCOMING",
+        "bank_settled_at": "2026-11-30T10:12:00+00:00"
+      }
+    }
+  },
+  {
+    "id": "case-30",
+    "true_cause": "AMOUNT_TYPO",
+    "mismatch": {
+      "type": "AMOUNT_MISMATCH",
+      "payment_id": "52fbe43b-9954-4eb4-8025-7ad1eb2263dd",
+      "bank_reference": "BNK-EDD968311CA3",
+      "ledger_amount_minor": 826449,
+      "bank_amount_minor": 826494,
+      "currency": "USD",
+      "details": {
+        "difference_minor": 45,
+        "cross_currency": false,
+        "bank_memo": ""
+      }
+    }
+  }
+]
